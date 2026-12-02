@@ -48,13 +48,13 @@ function findNewDistance (pattern, program) {
 
         for (const [color, count] of Object.entries(colors)) {
             if (count > 0) {
-                const position = pattern.indexOf(color);
-                const distance = getDistance(patternIndex, position);
+                const target = pattern.indexOf(color);
+                const distance = getDistance(patternIndex, target);
 
                 if (distance > maxDistance) {
                     maxDistance = distance;
                     bestColor = color;
-                    bestPosition = position;
+                    bestPosition = target;
                 }
             }
         }
